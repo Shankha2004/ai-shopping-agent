@@ -1,5 +1,9 @@
 # AI Shopping Agent
 
+**Project website screenshot**
+
+![AI Shopping Agent showing headphone recommendations under ₹5,000](project-website.png)
+
 Search an electronics catalog by brand, model, or category, set a budget in rupees, and compare products by price, specifications, and ratings. The Streamlit chat interface uses LangChain and Groq to query a local SQLite catalog.
 
 ## Run locally
